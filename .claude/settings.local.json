@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:digi-man.co.jp)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(npm run build:*)",
+      "Skill(canvas-design)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)"
+    ]
+  }
+}
